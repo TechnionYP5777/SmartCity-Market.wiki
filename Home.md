@@ -1,3 +1,5 @@
+# SmartMarket
+
 SmartMarket is a software for managing the supermarket inventory easily and effectively. The software will also improve the costumer buying experience.
 
 # General Features:
