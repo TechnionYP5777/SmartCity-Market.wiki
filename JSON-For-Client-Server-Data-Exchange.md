@@ -1,8 +1,6 @@
-# **General Info**
-`TODO`
 # **JSON**
 ## **What Is JSON**
-JSON stand for JavaScript Object Notation. JSON is a data format that is easy for humans to read and write and easy for machines to "understand".
+JSON stands for JavaScript Object Notation. JSON is a data format that is easy for humans to read and write and easy for machines to "understand". JSON is a lightweight format that is used for data interchanging.
 ## **Why we choose JSON**
 In our project we use Client Server model. There is the market server that run all the logic behind the scene, and there are clients such as manager, workers and costumers that read and write info to the server. 
 Because of those needs we choose JSON for our Client Server Data Exchange. JSON support the following:
@@ -12,4 +10,5 @@ Because of those needs we choose JSON for our Client Server Data Exchange. JSON 
 * It can be used with modern programming 
 
 # **References**
-https://www.tutorialspoint.com/json/index.htm
+[What is json and why would i use it](http://stackoverflow.com/questions/383692/what-is-json-and-why-would-i-use-it?rq=1)
+[JSON tutorial](https://www.tutorialspoint.com/json/index.htm)
