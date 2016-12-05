@@ -9,5 +9,5 @@ The client–server model is a distributed application structure that partitions
 
 
 # **References**
-[Client Server Model](https://en.wikipedia.org/wiki/Client%E2%80%93server_model#Client_and_server_role)
-[Java Server Side - Where To Start](http://stackoverflow.com/questions/29550490/server-side-java-where-to-start)
+[Client Server Model](https://en.wikipedia.org/wiki/Client%E2%80%93server_model#Client_and_server_role)  
+[Java Server Side - Where To Start](http://stackoverflow.com/questions/29550490/server-side-java-where-to-start)  
