@@ -1,1 +1,0 @@
-@Authors: Aviad Cohen, Noam Yefet, Shimon Azulay, Idan Atias, Lior Ben Ami.
