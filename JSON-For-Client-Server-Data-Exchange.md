@@ -7,9 +7,10 @@ Because of those needs we choose JSON for our Client Server Data Exchange. JSON 
 * JSON format is used for serializing and transmitting structured data over network connection.
 * It is primarily used to transmit data between a server and web applications.
 * Web services and APIs use JSON format to provide public data.
-* It can be used with modern programming 
+* It can be used with modern programming  
+
 # **How We Use JSON**
-`TODO`
+`TODO`  
 # **References**
 [What is json and why would i use it](http://stackoverflow.com/questions/383692/what-is-json-and-why-would-i-use-it?rq=1)  
 [JSON tutorial](https://www.tutorialspoint.com/json/index.htm)    
