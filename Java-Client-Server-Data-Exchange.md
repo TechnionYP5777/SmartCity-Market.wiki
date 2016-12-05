@@ -1,4 +1,4 @@
-# ** General Info**
+# **General Info**
 `TODO`
 # **JSON**
 ## **What Is JSON**
