@@ -15,3 +15,7 @@ SmartMarket is a software for managing the supermarket inventory easily and effe
 5. Notification for relevant deals according to the client buying history and the current shopping.
 
 6. Big Data - collect statiscs on products (Best sellers, favorite manufactures, etc)
+
+# Authors:
+
+Aviad Cohen, Noam Yefet, Shimon Azulay, Idan Atias, Lior Ben Ami.
