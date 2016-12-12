@@ -13,17 +13,18 @@ Allowing transparent migration to new features
 
 # Maven project and module
 Maven project and Maven module are basically the same but with 
+`TODO`
 
 
 # How to use maven in our project 
 In SmartCity-Market project there are 4 modules - Cart, Server, Employee, Common. All those modules are 
-
+`TODO`
 ## Configure dependencies
-
+`TODO`
 ## Configure maven compiler
-
+`TODO`
 ## Run maven test
-
+`TODO`
 # References
 [Maven Home Page](https://maven.apache.org/)  
 [[LD] Maven in Eclipse (m2e) Toturial](https://www.youtube.com/watch?v=yb-VG-s-Ifc&list=PLwAX_Bwbts_c4iHfJBN9JU1tNdmzgo6E_)
