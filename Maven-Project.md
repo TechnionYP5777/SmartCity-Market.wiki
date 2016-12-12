@@ -25,7 +25,7 @@ In SmartCity-Market project there are 4 modules - Cart, Server, Employee, Common
 ## Run maven test
 
 # References
-[Maven Home Page](https://maven.apache.org/)
+[Maven Home Page](https://maven.apache.org/)  
 [[LD] Maven in Eclipse (m2e) Toturial](https://www.youtube.com/watch?v=yb-VG-s-Ifc&list=PLwAX_Bwbts_c4iHfJBN9JU1tNdmzgo6E_)
 
 
