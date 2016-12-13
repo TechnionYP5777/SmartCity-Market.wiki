@@ -16,11 +16,11 @@ In SmartCity-Market project there are 4 modules - Cart, Server, Employee, Common
 When creating a module project you need to define its parent project. A module project fan be generated to a single artifact (jar). While compiling the hole project the Reactor (The mechanism in Maven that handles multi-module projects) Collects all the available modules to build, sorts the projects into the correct build order,builds the selected projects in order.
 
 ## Configure dependencies
-You can add dependency for your module by the graphic tool pom
-![GUI-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxc3hlS1RSUzNkWGs)
-Or you can add it by the pom xml
-![xml-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxU0d2TklxcnRzNk0)
-## Configure maven compiler
+You can add dependency for your module by the graphic tool pom  
+![GUI-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxc3hlS1RSUzNkWGs)  
+Or you can add it by the pom xml  
+![xml-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxU0d2TklxcnRzNk0)  
+## Configure maven compiler  
 
 ## Run maven test
 
