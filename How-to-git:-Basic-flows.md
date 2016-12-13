@@ -40,5 +40,3 @@ If there are conflicts, act the same as described in 7 but this time after all c
 
 **Note**: if you did something wrong (before pushing) - stay calm! For some of the common git commands there is an "abort" command.
 So if for example, your getting too many conflicts when using 'git pull --rebase' and don't want to handle it by yourselves, you can use **git rebase --abort** and return to the last "stable" phase.
-
-Idan Atias
