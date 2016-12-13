@@ -10,6 +10,8 @@ Suppose you have written some code and you want to commit & push this code to th
 
 1. See what's changed before commiting - use **git diff** for seeing what you deleted (in red) and what's added (in green).
 
+2. Add the "diff" to the future commit by using: **git add filename_that_hold_the_diff** (you can write here multiple files)
+
 2. Verify that ONLY the files you changed will be part of your commit - do this with: **git status**
 (only changes to files in green will be commited)
 
