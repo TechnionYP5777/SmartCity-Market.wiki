@@ -28,10 +28,10 @@ public class CatalogProductDemonstration {
 		System.out.println(json);
 		System.out.println(gson.toJson(gson.fromJson(json, CatalogProduct.class)));
 	}
-}```
+}`
 
 The result (After run the method as junit):
-`{"barcode":11,"name":"Bamba","manufacturer":{"id":11,"name":"Osem"},"description":"","price":12.0}
+```{"barcode":11,"name":"Bamba","manufacturer":{"id":11,"name":"Osem"},"description":"","price":12.0}
 {"barcode":11,"name":"Bamba","manufacturer":{"id":11,"name":"Osem"},"description":"","price":12.0}`
 
 ### SQL DB-Server Side
