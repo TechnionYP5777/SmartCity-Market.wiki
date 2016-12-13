@@ -21,10 +21,10 @@ You can add dependency for your module by the graphic tool pom.
 Or you can add it by the pom xml.  
 ![xml-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxU0d2TklxcnRzNk0) 
 We can add dependecy for all the modules by adding it to the main project.  
-![Project-Dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxT0IzcXNzM3BvZk0) 
+![Project-Dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxT0IzcXNzM3BvZk0)   
 
 ## Configure maven compiler  
- We can configure the maven compiler and the JDK.
+ We can configure the maven compiler and the JDK.  
 ![maven-compiler](https://drive.google.com/open?id=0B4g5jbhEYGZxSzFKME5DbFdQUjA)  
 ## Run maven test
 We can run the maven test by: right click on the main project pom.xml -> run as -> maven test.  
