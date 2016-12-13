@@ -15,7 +15,7 @@ For the Client-Server communication we use the [Gson Library](https://github.com
 Gson made by google, designed to "convert Java Objects into JSON and back".
 We chose Gson for that purpose exactly, mainly because it's using simplicity.
 * An example to demonstrate the using on our type - `BasicCommonClasses.CatalogProduct` object:
-``java
+```java
 import org.junit.Test;
 import com.google.gson.Gson;
 import BasicCommonClasses.*;
@@ -28,11 +28,14 @@ public class CatalogProductDemonstration {
 		System.out.println(json);
 		System.out.println(gson.toJson(gson.fromJson(json, CatalogProduct.class)));
 	}
-}``
+}
+```
 
 The result (After run the method as junit):
-`   {"barcode":11,"name":"Bamba","manufacturer":{"id":11,"name":"Osem"},"description":"","price":12.0}
-{"barcode":11,"name":"Bamba","manufacturer":{"id":11,"name":"Osem"},"description":"","price":12.0}`
+```json
+{"barcode":11,"name":"Bamba","manufacturer":{"id":11,"name":"Osem"},"description":"","price":12.0}
+{"barcode":11,"name":"Bamba","manufacturer":{"id":11,"name":"Osem"},"description":"","price":12.0}
+```
 
 ### SQL DB-Server Side
 `\\TODO:`
