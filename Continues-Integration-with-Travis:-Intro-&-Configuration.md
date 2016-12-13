@@ -2,10 +2,10 @@
 Travis CI is a hosted, distributed continuous integration service used to build and test software projects hosted at GitHub.
 
 ### Why do we need it?
-For verifying each commit pushed the project's repository is not ruining the build or making some our tests to fail.
+For verifying each commit pushed to the project's repository is not ruining the build or making some of our tests to fail.
 
 ### How do we integrate this with our GitHub project?
-First you need check in the [travis site](https://travis-ci.com/) - https://travis-ci.com/ and login via your GitHub account.
+First you need check in the [travis site](https://travis-ci.com/) - and login via your GitHub account.
 Now select the repositories you want to enable this tool for. (Admin permissions needed for that)
 
 ### Configuring travis
