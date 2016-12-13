@@ -14,7 +14,7 @@ Because of those needs we choose JSON for our Client Server Data Exchange. JSON 
 For the Client-Server communication we use the [Gson Library](https://github.com/google/gson).
 Gson made by google, designed to "convert Java Objects into JSON and back".
 We chose Gson for that purpose exactly, mainly because it's using simplicity.
-* An example to demonstrate the using on our type - `BasicCommonClasses.CatalogProduct` object:
+* An example which demonstrates the using of Gson on our type - `BasicCommonClasses.CatalogProduct` object:
 ```java
 import org.junit.Test;
 import com.google.gson.Gson;
