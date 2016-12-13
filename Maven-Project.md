@@ -17,7 +17,7 @@ When creating a module project you need to define its parent project. A module p
 
 ## Configure dependencies
 You can add dependency for your module by the graphic tool pom.  
-![GUI-dependency](https://s29.postimg.org/735dswodv/Screenshot_from_2016_12_13_08_28_26.png)  
+![GUI-dependency](https://s29.postimg.org/truksh5rr/Screenshot_from_2016_12_13_08_28_26.png)  
 Or you can add it by the pom xml.  
 ![xml-dependency](https://s29.postimg.org/otc4b28ab/Screenshot_from_2016_12_13_08_30_37.png)  
 We can add dependecy for all the modules by adding it to the main project.  
