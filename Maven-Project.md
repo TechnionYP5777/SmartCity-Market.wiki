@@ -19,13 +19,13 @@ When creating a module project you need to define its parent project. A module p
 You can add dependency for your module by the graphic tool pom.  
 ![GUI-dependency](https://s29.postimg.org/735dswodv/Screenshot_from_2016_12_13_08_28_26.png)  
 Or you can add it by the pom xml.  
-![xml-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxU0d2TklxcnRzNk0)  
+![xml-dependency](https://s29.postimg.org/otc4b28ab/Screenshot_from_2016_12_13_08_30_37.png)  
 We can add dependecy for all the modules by adding it to the main project.  
-![Project-Dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxT0IzcXNzM3BvZk0)   
+![Project-Dependency](https://s29.postimg.org/e7s8z21yr/Screenshot_from_2016_12_13_08_32_13.png)   
 
 ## Configure maven compiler  
  We can configure the maven compiler and the JDK.  
-![maven-compiler](https://drive.google.com/open?id=0B4g5jbhEYGZxSzFKME5DbFdQUjA)  
+![maven-compiler](https://s29.postimg.org/qaxkmmd0z/Screenshot_from_2016_12_13_08_33_15.png)  
 ## Run maven test
 We can run the maven test by: right click on the main project pom.xml -> run as -> maven test.  
 
