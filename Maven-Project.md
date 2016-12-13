@@ -17,7 +17,7 @@ When creating a module project you need to define its parent project. A module p
 
 ## Configure dependencies
 You can add dependency for your module by the graphic tool pom  
-![GUI-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxU0d2TklxcnRzNk0)  
+https://drive.google.com/open?id=0B4g5jbhEYGZxU0d2TklxcnRzNk0
 Or you can add it by the pom xml  
 ![xml-dependency](https://drive.google.com/open?id=0B4g5jbhEYGZxU0d2TklxcnRzNk0)  
 ## Configure maven compiler  
