@@ -29,4 +29,4 @@ This module includes all the shared common classes.
 
 # **High Level Desgin**  
 ### Component Diagram  
-<a href='https://postimg.org/image/i26uc1khp/' target='_blank'><img src='https://s30.postimg.org/i26uc1khp/asd.jpg' border='0' alt='postimage'/></a>
+[url=https://postimg.org/image/i26uc1khp/][img]https://s30.postimg.org/rmqgyx9tt/asd.jpg[/img][/url][url=https://postimage.org/index.php?lang=french]heberger image[/url]
