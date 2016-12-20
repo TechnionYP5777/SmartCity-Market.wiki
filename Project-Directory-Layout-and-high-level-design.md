@@ -31,4 +31,4 @@ This module includes all the shared common classes.
 ## System Diagram  
 ![uml](https://s30.postimg.org/rmqgyx9tt/asd.jpg)  
 
-[https://s30.postimg.org/rmqgyx9tt/asd.jpg](system diagram uml direct link)
+https://s30.postimg.org/rmqgyx9tt/asd.jpg
