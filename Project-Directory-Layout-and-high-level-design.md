@@ -26,3 +26,7 @@ This module implements the cart (costumer) application.
 ## Common
 
 This module includes all the shared common classes.
+
+**### High Level Desgin**  
+## Component Diagram  
+![highLevelUml](https://s30.postimg.org/amgkopsz5/asd.jpg)
