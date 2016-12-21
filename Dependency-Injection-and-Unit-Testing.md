@@ -13,18 +13,18 @@ If the Java class creates an instance of another class via the new operator, it 
 ### Let’s show an example of how unit testing could be done easier with using DI    
 As we said earlier every class gets it is own dependencies from outside. So suppose that we have a class Server that depend on Database service. 
 
-`public class Server {
-	private IDatabase database;
-	public Server(IDatabase database) {
-		this.database = database;
-	}
+`public class Server {  
+	private IDatabase database;  
+	public Server(IDatabase database) {  
+		this.database = database;  
+	}  
 	
-	Data requestData() {
-		...
-		database.getData();
-		...
-	}
-}
+	Data requestData() {  
+		...  
+		database.getData();  
+		...  
+	}  
+}  
 
 public interface IDatabase {
 
