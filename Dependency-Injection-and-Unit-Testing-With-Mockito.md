@@ -5,7 +5,7 @@ This is just a quick overview and for much more reading check this websites
 
 ## What is Dependency Injection?    
 First as the name DI suggest it involves with inject dependencies. A dependency is another object that your class is needed to function correctly. For example if your server module fetch data from a database object we can say that the server has a dependency on the database object. Inject dependency means that a dependency is pushed to your class from the outside instead of creating your dependencies from inside the class.
-So when we want to create a class that depended on other objects we need to define the dependencies of that class in a dependency injection container. So now instead of initiating your own class, you request that container to imitate it for you with all of it dependencies.  
+So when we want to create a class that depended on other objects we need to define the dependencies of that class in a dependency injection container. So now instead of initiating your own class, you request the container to initiate it for you with all of it dependencies.  
 ## What is good for?    
 Make our code cleaner, easy to modify and easy to read. By transferring the responsibility of creating your class by yourself to a dependency injection container and change its dependencies only with a configuration class, ones can get more modulating and flexible code. Ideally Java classes should be as independent as possible from other Java classes. This increases the possibility of reusing these classes and to be able to test them independently from other classes.  
 ## How DI can be good for unit testing?  
