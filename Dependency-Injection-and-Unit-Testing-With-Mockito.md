@@ -1,5 +1,5 @@
 # Dependency Injection and Testing
-This is just a quick overview and for more reading about this subject check those websites  
+This is just a quick overview and for more reading about this subject check the following websites  
 [Dependency Injection #1](https://www.codeproject.com/Articles/615139/An-Absolute-Beginners-Tutorial-on-Dependency-Inver)    
 [Dependency Injection #2](http://www.vogella.com/tutorials/DependencyInjection/article.html)    
 
