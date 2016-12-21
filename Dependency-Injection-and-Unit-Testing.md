@@ -13,32 +13,29 @@ If the Java class creates an instance of another class via the new operator, it 
 ### Let’s show an example of how unit testing could be done easier with using DI    
 As we said earlier every class gets it is own dependencies from outside. So suppose that we have a class Server that depend on Database service. 
 
-`public class Server {  `
-	`private IDatabase database;  `
-	`public Server(IDatabase database) {  `
-		`this.database = database;  `
-	`}  `
+``````java
+public class Server {
+	private IDatabase database;
+	public Server(IDatabase database) {
+		this.database = database;
+	}	
+	Data requestData() {
+		database.getData();
+	}
+}
+
+public interface IDatabase {
+	Data getData();
+}
+
+public class Database implements IDatabase {
 	
-	`Data requestData() {  `
-		`...  `
-		`database.getData();  `
-		`...  `
-	`}  `
-`}  `
-
-`public interface IDatabase {`
-
-	`Data getData();`
-
-`}`
-
-`public class Database implements IDatabase {`
-	
-	`@Override`
-	`Data getData() {`
-		`// do work`
-	`}`
-`}`
+	@Override
+	Data getData() {
+		// do work
+	}
+}
+``````
 
 Now we can use mocking with Mockito framework (that I will demonstrate next) to create a mocking implementation of IDatabase interface and pass it to Server class. In that way we can test the Server class isolated completely from the Database service dependency.
 
@@ -46,7 +43,8 @@ Now we can use mocking with Mockito framework (that I will demonstrate next) to 
 Mock objects (mocks) are objects which behave similar as the real object. But these mocks are not programmed. They are configured to behave in a certain predefined way. Mock is an English word which means to mimic or to imitate.
 Let’s go back to the Server and database example. Now our unit test class will look like that:  
 
-`@RunWith(MockitoJUnitRunner.class)
+``````java
+@RunWith(MockitoJUnitRunner.class)
 public class ServerUnitTest {
 
 	private Server server;
@@ -70,7 +68,8 @@ public class ServerUnitTest {
 		// the database logic
 		assertEquals(KnownDataValue,server.getData());
 	}	
-}`  
+}
+``````  
 
 ### Useful Mockito functions  
 Use this when you want to return values from a mock methods  
@@ -81,23 +80,31 @@ For more useful operation check this site
 [Mockito toturial](https://www.tutorialspoint.com/mockito/index.htm)  
 ### Integrate Mockito to your project:  
 Simply add this dependency to your project:
-`  	<dependency>`
-  		`<groupId>org.mockito</groupId>`
-  		`<artifactId>mockito-all</artifactId>`
-  		`<version>2.0.2-beta</version>`
- 	`</dependency>`  
+
+``````xml
+<dependency>
+    <groupId>org.mockito</groupId>
+    <artifactId>mockito-all</artifactId>
+    <version>2.0.2-beta</version>
+</dependency>
+ ``````  
 
 ## **Integrate and use DI**  
 For DI we going to use Guice service by google. Add this dependency to your project:  
-`<dependency>`
-    `<groupId>com.google.inject</groupId>`
-    `<artifactId>guice</artifactId>`
-    `<version>4.1.0</version>`
-`</dependency>`  
+   
+``````xml
+<dependency>
+    <groupId>com.google.inject</groupId>
+    <artifactId>guice</artifactId>
+    <version>4.1.0</version>
+</dependency>
+ ``````  
 
 ### To use DI just follow this example:  
 I will use the server-database example, so if you skipped it, return and read it.  
-`public class ServerModule extends AbstractModule {
+
+``````java
+public class ServerModule extends AbstractModule {
   @Override 
   protected void configure() {
 
@@ -122,7 +129,8 @@ public static void main(String[] args) {
      */
     Server server = injector.getInstance(Server.class);
     ...
-}`  
+}
+``````  
 
 For more info check the GitHub project 
 [Guice](https://github.com/google/guice/wiki)  
