@@ -1,19 +1,19 @@
 # Dependency Injection and Testing
-This is just a quick overview and for much more reading check this websites
-[Dependency Injection #1](https://www.codeproject.com/Articles/615139/An-Absolute-Beginners-Tutorial-on-Dependency-Inver)  
-[Dependency Injection #2](http://www.vogella.com/tutorials/DependencyInjection/article.htm  
+This is just a quick overview and for much more reading check this websites  
+[Dependency Injection #1](https://www.codeproject.com/Articles/615139/An-Absolute-Beginners-Tutorial-on-Dependency-Inver)    
+[Dependency Injection #2](http://www.vogella.com/tutorials/DependencyInjection/article.html)    
 
-## **What is Dependency Injection? **
+## What is Dependency Injection?    
 First as the name DI suggest it involves with inject dependencies. A dependency is another object that your class is needed to function correctly. For example if your server module fetch data from a database object we can say that the server has a dependency on the database object. Inject dependency means that a dependency is pushed to your class from the outside instead of creating your dependencies from inside the class.
 So when we want to create a class that depended on other objects we need to define the dependencies of that class in a dependency injection container. So now instead of initiating your own class, you request that container to imitate it for you with all of it dependencies.  
-## **What is good for?**  
+## What is good for?    
 Make our code cleaner, easy to modify and easy to read. By transferring the responsibility of creating your class by yourself to a dependency injection container and change its dependencies only with a configuration class, ones can get more modulating and flexible code. Ideally Java classes should be as independent as possible from other Java classes. This increases the possibility of reusing these classes and to be able to test them independently from other classes.  
-## **How DI can be good for unit testing?**  
+## How DI can be good for unit testing?  
 If the Java class creates an instance of another class via the new operator, it cannot be used (and tested) independently from this class and this is called a hard dependency. With dependency injection every class define its own other objects that it depended on and not initiate by itself. With this method one can make unit test for his class and his functionality only!   
-### Let’s show an example of how unit testing could be done easier with using DI  
+### Let’s show an example of how unit testing could be done easier with using DI    
 As we said earlier every class gets it is own dependencies from outside. So suppose that we have a class Server that depend on Database service. 
 
-`Public class Server {
+`public class Server {
 	private IDatabase database;
 	public Server(IDatabase database) {
 		this.database = database;
