@@ -13,32 +13,32 @@ If the Java class creates an instance of another class via the new operator, it 
 ### Let’s show an example of how unit testing could be done easier with using DI    
 As we said earlier every class gets it is own dependencies from outside. So suppose that we have a class Server that depend on Database service. 
 
-`public class Server {  
-	private IDatabase database;  
-	public Server(IDatabase database) {  
-		this.database = database;  
-	}  
+`public class Server {  `
+	`private IDatabase database;  `
+	`public Server(IDatabase database) {  `
+		`this.database = database;  `
+	`}  `
 	
-	Data requestData() {  
-		...  
-		database.getData();  
-		...  
-	}  
-}  
+	`Data requestData() {  `
+		`...  `
+		`database.getData();  `
+		`...  `
+	`}  `
+`}  `
 
-public interface IDatabase {
+`public interface IDatabase {`
 
-	Data getData();
+	`Data getData();`
 
-}
+`}`
 
-public class Database implements IDatabase {
+`public class Database implements IDatabase {`
 	
-	@Override
-	Data getData() {
-		// do work
-	}
-}`
+	`@Override`
+	`Data getData() {`
+		`// do work`
+	`}`
+`}`
 
 Now we can use mocking with Mockito framework (that I will demonstrate next) to create a mocking implementation of IDatabase interface and pass it to Server class. In that way we can test the Server class isolated completely from the Database service dependency.
 
