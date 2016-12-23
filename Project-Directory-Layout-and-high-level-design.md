@@ -33,3 +33,10 @@ This module includes all the shared common classes.
 
 Direct link to the system diagram  
 https://s30.postimg.org/rmqgyx9tt/asd.jpg
+
+
+## Maven Project 
+We are using maven to compile our modules.  
+There are 4 modules:  
+Cart, Employee, Server and Common.  
+The main maven project is SmartCity-Market.  
