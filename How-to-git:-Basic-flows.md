@@ -27,16 +27,16 @@ Suppose you have written some code and you want to commit & push this code to th
 (This command downloads all repo's commits to your local host and then tries to put your commits ON TOP of them.
 The advantage of using this method instead of a "straight" 'git push' is that we can fix conflicts before pushing to the remote repo. While conflicts made by 'git push' require another commit - merge commit. clarification: There can also be conflicts when using 'git pull --rebase' if someone else pushed its code in the time between your 'git pull --rebase' and 'git push')
 
-7. Fix conflicts: If git tells you there are conflicts, use **git status** to see what files require fixing. (or by using git diff)
-In these files look for strings: ">>>", "<<<". The code between "HEAD" and "===" is the "old code". The code between the "===" and your commit title is your code. Decide what to erase/keep but anyway - make sure only code is left in this files and nothing other. So all those automatically added strings like ">>>", "===", ">>>", "HEAD", commit tile - should be deleted.
+7. Fix conflicts: If git tells you there are conflicts, use **git status** to see what files require fixing. (or by using **git diff**)
+In these files look for strings: ">>>", "<<<". The code between "HEAD" and "===" is the "old code". The code between the "===" and your commit title is your code. Decide what to erase/keep but anyway - make sure only **code** is left in this files and nothing other. So all those automatically added strings like ">>>", "===", ">>>", "HEAD", commit title - should be deleted.
 Once done, git add this file with: **git add file_name**
 
-8. If stage 7 was irrelevant for you (there were no conflicts) skip this stage, else- you need to continue rebase until no more conflicts. Do this with **git rebase --continue**
+8. If previous stage was irrelevant for you (there were no conflicts) skip this stage, else- you need to continue rebase until no more conflicts. Do this with **git rebase --continue**
 
 9. After all conflicts were fixed and we are based, we are good to go - push your commits with **git push** and that's it.
 
-10. [optional] As already mentioned, conflicts may apply also in this stage (after stage 9), although chances are low.
-If there are conflicts, act the same as described in 7 but this time after all conflicts fixed and files were added with git add, use git commit to apply the "merge-commit". After merge commit is ready, "re-push" with git push.
+10. [optional] As already mentioned, conflicts may apply also in this stage, although chances are low.
+If there are conflicts, act the same as described in 9 but this time after all conflicts fixed and files were added with **git add**, use **git commit** to apply the "merge-commit". After merge commit is ready, "re-push" with **git push**.
 
 **Note**: if you did something wrong (before pushing) - stay calm! For some of the common git commands there is an "abort" command.
-So if for example, your getting too many conflicts when using 'git pull --rebase' and don't want to handle it by yourselves, you can use **git rebase --abort** and return to the last "stable" phase.
+So if for example, your getting too many conflicts when using '**git pull --rebase**' and don't want to handle it by yourself, you can use **git rebase --abort** and return to the last "stable" phase.
