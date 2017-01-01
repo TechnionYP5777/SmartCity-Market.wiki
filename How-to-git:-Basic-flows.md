@@ -27,7 +27,7 @@ Suppose you have written some code and you want to commit & push this code to th
 (This command downloads all repo's commits to your local host and then tries to put your commits ON TOP of them.
 The advantage of using this method instead of a "straight" 'git push' is that we can fix conflicts before pushing to the remote repo. While conflicts made by 'git push' require another commit - merge commit. clarification: There can also be conflicts when using 'git pull --rebase' if someone else pushed its code in the time between your 'git pull --rebase' and 'git push')
 
-7. Fix conflicts: If git tells you there are conflicts, use git status to see what files require fixing. (or by using git diff)
+7. Fix conflicts: If git tells you there are conflicts, use **git status** to see what files require fixing. (or by using git diff)
 In these files look for strings: ">>>", "<<<". The code between "HEAD" and "===" is the "old code". The code between the "===" and your commit title is your code. Decide what to erase/keep but anyway - make sure only code is left in this files and nothing other. So all those automatically added strings like ">>>", "===", ">>>", "HEAD", commit tile - should be deleted.
 Once done, git add this file with: **git add file_name**
 
