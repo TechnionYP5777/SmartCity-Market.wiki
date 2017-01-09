@@ -5,6 +5,9 @@ Codecov is a tool for measuring the degree to which the source code of a program
 Testing source code helps prevents bugs and syntax errors by executing each line with a known variable and asserting an expected output.
 This tool lets us know how much of our code is tested and therefor helps developers reduce chances for bugs and other errors.
 
+## Pricing
+Free for public repositories :)
+
 ## How do we integrate it with GitHub?
 
 1. Sign up in [codecov.io](https://codecov.io/gh) via your GitHub account
