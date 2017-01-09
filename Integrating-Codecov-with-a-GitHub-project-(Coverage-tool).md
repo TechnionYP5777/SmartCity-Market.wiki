@@ -35,6 +35,7 @@ After last stage is done, you should have something similar to these badges:
 
 Pressing on them will lead you to Travis/Codecov websites for more details.
 
+(You can also install the Codecov chrome extension from [here](https://www.google.co.il/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj-i8b3_7TRAhVF7hoKHbDLCz8QFggYMAA&url=https%3A%2F%2Fchrome.google.com%2Fwebstore%2Fdetail%2Fcodecov-extension%2Fkeefkhehidemnokodkdkejapdgfjmijf&usg=AFQjCNEs4DjVvecUTH7mRks83-6NRFvWcg&sig2=JEs-unIU7sWa_MPAYM9m5w&bvm=bv.142059868,d.d2s) for "seeing" the coverage on the files in github)
 
 That's it! :)
 
