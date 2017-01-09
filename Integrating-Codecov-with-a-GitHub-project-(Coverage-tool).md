@@ -7,7 +7,7 @@ This tool lets us know how much of our code is tested and therefor helps develop
 
 ## How do we integrate it with GitHub?
 
-1. Sign up in codecov.io via your GitHub account
+1. Sign up in [codecov.io](https://codecov.io/gh) via your GitHub account
 2. Choose the repository you want to apply the coverage for. (Projects under TechnionYPP were already granted access)
 3. Update your pom.xml, as seen [here](https://github.com/codecov/example-java-maven/blob/master/pom.xml#L47-L58)
 4. Update your .travis.yml, as seen [here](https://github.com/codecov/example-java-maven/blob/master/.travis.yml#L7) (make sure to have "**mvn cobertura:cobertura**" line in your travis file [under "script"])
