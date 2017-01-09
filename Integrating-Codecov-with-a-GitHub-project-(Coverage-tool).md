@@ -27,6 +27,14 @@ For example - this is the [SmartMarket codecov page](https://codecov.io/gh/Techn
 
 8. Add badges to your project's [README](https://github.com/TechnionYP5777/SmartCity-Market/blob/master/README.md) file: A badge is like a "live" icon that lets the developers (and the visitors) of a repository know the status of their project. For example - if the build is passing or not and what is the coverage percent. For getting the coverage badge add "**\[!\[codecov](https://codecov.io/gh/TechnionYP5777/project-name/branch/master/graph/badge.svg)](https://codecov.io/gh/TechnionYP5777/project-name)**". For adding a "build" badge add "**\[!\[Build Status](https://travis-ci.org/TechnionYP5777/project-name.png)](https://travis-ci.org/TechnionYP5777/project-name**)"
 
+After last stage is done, you should have these badges:
+
+[![Build Status](https://travis-ci.org/TechnionYP5777/SmartCity-Market.png)](https://travis-ci.org/TechnionYP5777/SmartCity-Market)
+
+[![codecov](https://codecov.io/gh/TechnionYP5777/SmartCity-Market/branch/master/graph/badge.svg)](https://codecov.io/gh/TechnionYP5777/SmartCity-Market)
+
+Pressing on them will lead you to Travis/Codecov websites for more details.
+
 
 That's it! :)
 
