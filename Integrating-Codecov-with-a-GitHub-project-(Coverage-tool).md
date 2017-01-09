@@ -22,7 +22,7 @@ much explains itself but there are few things that will be better to know: **ign
 The coverage result can be found under your repository section in codecov.io.
 For example - this is the [SmartMarket codecov page](https://codecov.io/gh/TechnionYP5777/SmartCity-Market). You can search this site for more cool analyses you can do to your code.
 
-8. Add badges to your project's README file: A badge is like a "live" icon that lets the developers (and the visitors) of a repository know the status of their project. For example - if the build is passing or not and what is the coverage percent. For getting the coverage badge add "**\[!\[codecov](https://codecov.io/gh/TechnionYP5777/project-name/branch/master/graph/badge.svg)](https://codecov.io/gh/TechnionYP5777/project-name)**". For adding a "build" badge add "**\[!\[Build Status](https://travis-ci.org/TechnionYP5777/project-name.png)](https://travis-ci.org/TechnionYP5777/project-name**)"
+8. Add badges to your project's [README](https://github.com/TechnionYP5777/SmartCity-Market/blob/master/README.md) file: A badge is like a "live" icon that lets the developers (and the visitors) of a repository know the status of their project. For example - if the build is passing or not and what is the coverage percent. For getting the coverage badge add "**\[!\[codecov](https://codecov.io/gh/TechnionYP5777/project-name/branch/master/graph/badge.svg)](https://codecov.io/gh/TechnionYP5777/project-name)**". For adding a "build" badge add "**\[!\[Build Status](https://travis-ci.org/TechnionYP5777/project-name.png)](https://travis-ci.org/TechnionYP5777/project-name**)"
 
 
 That's it! :)
