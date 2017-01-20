@@ -27,7 +27,10 @@ We can add dependecy for all the modules by adding it to the main project.
  We can configure the maven compiler and the JDK.  
 ![maven-compiler](https://s29.postimg.org/t3qs6nddj/Screenshot_from_2016_12_13_08_32_13.png)  
 ## Run maven test
-We can run the maven test by: right click on the main project pom.xml -> run as -> maven test.  
+We can run the maven test by: right click on the main project pom.xml -> run as -> maven test.
+
+## Run maven install
+We can run the maven test by: right click on the main project pom.xml -> run as -> maven install.
 
 # References
 [Maven Home Page](https://maven.apache.org/)  
