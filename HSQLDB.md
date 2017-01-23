@@ -26,15 +26,13 @@ This is an example of how to use the JDBC to connect HSQLDB:
 
 	`try {
 	Connection connection = DriverManager.getConnection("jdbc:hsqldb:file:" + DATABASE_PATH, "SA", "");
-        if (connection!= null)
-            System.out.println("Connection created successfully");
-            
-      else
-           System.out.println("Problem with creating connection");
-       }
-	catch (SQLException e) {
+          if (connection!= null)
+             System.out.println("Connection created successfully");  
+          else
+             System.out.println("Problem with creating connection");
+        }catch (SQLException e) {
           //handle error in connection
-	e.printStackTrace();
+	  e.printStackTrace();
 	}
 
 (Where the DATABASE_PATH is the path where you want the database will be placed). If the database is exist – it will connect to it, else it will create it.
