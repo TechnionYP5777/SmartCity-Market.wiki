@@ -7,12 +7,14 @@ An embedded database system is a database management system (DBMS) which is tigh
 In this way , the only thing you need do to is to include the database to the project, and it will to the rest (of course, the programmer should use the JDBC library to connect to the embedded database). Simple as that! No need to search for external SQL database or create such one – Just import and connect!
 ## How should I import HSQLDB
 Using Maven, you should add this dependency:
-<dependency>
+``<dependency>
     <groupId>org.hsqldb</groupId>
     <artifactId>hsqldb</artifactId>
     <version>2.3.4</version>
 </dependency>
+
 (the version is the newest version to the time of writing those lines. You should check Maven Repository for newer version)
+
 # How to connect HSQLDB? (OR: how to use JDBC?)
 In order to connect HSQLDB, you should use JDBC to connect to it. JDBC (Java Database Connectivity) is an application programming interface (API) for the programming language Java, which defines how a client may access a database. It is part of the Java Standard Edition platform, from Oracle Corporation. It provides methods to query and update data in a database, and is oriented towards relational databases (From Wikipedia). For short, JDBC is the interface that allow programmer to connect to your database and run queries on it.
 This is an example of how to use the JDBC to connect HSQLDB:
