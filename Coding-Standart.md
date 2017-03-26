@@ -1,17 +1,17 @@
-#Purpose#
+# Purpose
 In this wiki we will detail the coding standard of *SmartMarket project*.
 Each contributer should restrict to them.
 
-##IDE##
+## IDE
 Use the newest Eclipse for Java developers. It is important due to the code refactoring plugin you should install and use - Spartainzer.
 
-##Spartanizer##
+## Spartanizer
 Open source project written by the professors and students from Computer Science Faculty, Technion. 
 The definition by it creators: "Eclipse plugin that performs automatic refactoring of Java source code, making it shorter, more efficient and more readable"
 In the project [page](https://github.com/SpartanRefactoring/Spartanizer) you can find all the info you need about it's advantages, installation and using.
 Use it to do the refactoring of all your code and don't ignore it tips. 
 
-##Documentation##
+## Documentation
 Use JavaDoc to all your classes.
 the minimum documentation should be in these format:
 ```java
