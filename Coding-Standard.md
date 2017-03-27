@@ -30,7 +30,7 @@ Open source project written by the professors and students from Computer Science
 The definition by it creators: "Eclipse plugin that performs automatic refactoring of Java source code, making it shorter, more efficient and more readable" 
 In the project [page](https://github.com/SpartanRefactoring/Spartanizer) you can find all the info you need about it's advantages, installation and using.
 Use it to do the refactoring of all your code and don't ignore itipst tips, except the following:
-1. got to Window > Preferences > Installed JREs > Spartanization Tips. remove the following tips
+1. got to Window > Preferences > Java > Installed JREs > Spartanization Tips. remove the following tips
 
 	a. Centification
 
