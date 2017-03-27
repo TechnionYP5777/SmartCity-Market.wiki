@@ -7,11 +7,27 @@ The SmartMarket Project created and developed by students (with guidance) as the
 * Use Java Language as your code base. Specific use the newest JDK from oracle site: [JDK 8 ](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
 * Use the newest [Eclipse for Java developers](http://www.eclipse.org/downloads/) . It is important due to the code refactoring plugin you should install and use - Spartainzer.
 
+## Warnings
+
+
 ## Spartanizer
 Open source project written by the professors and students from Computer Science Faculty, Technion. 
 The definition by it creators: "Eclipse plugin that performs automatic refactoring of Java source code, making it shorter, more efficient and more readable" 
 In the project [page](https://github.com/SpartanRefactoring/Spartanizer) you can find all the info you need about it's advantages, installation and using.
-Use it to do the refactoring of all your code and don't ignore it tips. 
+Use it to do the refactoring of all your code and don't ignore itipst tips, except the following:
+1. got to Window > Preferences > Installed JREs > Spartanization Tips. remove the following tips
+
+	a. Centification
+
+	b. Dollarization
+
+	c. Inlining
+
+	d. Ternarization. 
+
+2. on each project, cilick on the right-mouse click, choose Refactor > Spartanization Preferences. uncheck the following tips:
+
+	a. Canonicalization > TwoDeclarationsIntoOne.
 
 ## Documentation
 Use JavaDoc to all your classes.
