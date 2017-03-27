@@ -8,6 +8,23 @@ The SmartMarket Project created and developed by students (with guidance) as the
 * Use the newest [Eclipse for Java developers](http://www.eclipse.org/downloads/) . It is important due to the code refactoring plugin you should install and use - Spartainzer.
 
 ## Warnings
+As required in our project, we are using high resolution of warnings notification. In particular, we added this warnings (Beyond those that exist by default):
+1. Possible accidental Boolean assignment.
+1. empty statement
+1. unused object allocation
+1. missing synchronized modifier on inherited method
+1. class overrides 'equals()' but not 'hascode()'
+1. value of method parameter in not used.
+1. unused type parameter
+1. unnecessary 'else' statement
+1. unnecessary cast or 'instanceof' operation
+1. unnecessary declarion of thrown exception
+1. Missing '@override' annotation
+1. Missing '@deprecated' annotation
+1. potential null pointer access
+1. redundant null check
+
+You can add them by checking them in Window > Preferences > Compiler > Errors/Warnings
 
 
 ## Spartanizer
