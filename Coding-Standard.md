@@ -20,7 +20,6 @@ As required in our project, we are using high resolution of warnings notificatio
 1. unnecessary declarion of thrown exception
 1. Missing '@override' annotation
 1. Missing '@deprecated' annotation
-1. potential null pointer access
 1. redundant null check
 
 You can add them by checking them in Window > Preferences > Compiler > Errors/Warnings
