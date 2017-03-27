@@ -44,6 +44,7 @@ Use it to do the refactoring of all your code and don't ignore itipst tips, exce
 2. on each project, cilick on the right-mouse click, choose Refactor > Spartanization Preferences. uncheck the following tips:
 
 	a. Canonicalization > TwoDeclarationsIntoOne.
+	b. Idiomatic > ExpressionStatementAssertTrueFalse.
 
 ## Documentation
 Use JavaDoc to all your classes.
