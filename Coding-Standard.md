@@ -13,7 +13,7 @@ Use it to do the refactoring of all your code and don't ignore it tips.
 
 ## Documentation
 Use JavaDoc to all your classes.
-the minimum documentation should be in these format:
+the minimum documentation should be include:
 ```java
 /**
  * ClassName - Class Purpose short summary
