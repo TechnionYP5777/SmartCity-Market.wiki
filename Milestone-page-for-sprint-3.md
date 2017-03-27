@@ -1,4 +1,3 @@
-# Milestone page for sprint 3
 
 In this page, we note the tasks need to be done in sprint 3:
 
