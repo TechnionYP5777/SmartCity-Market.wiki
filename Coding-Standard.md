@@ -14,7 +14,6 @@ As required in our project, we are using high resolution of warnings notificatio
 1. unused object allocation
 1. missing synchronized modifier on inherited method
 1. class overrides 'equals()' but not 'hascode()'
-1. value of method parameter in not used.
 1. unused type parameter
 1. unnecessary 'else' statement
 1. unnecessary cast or 'instanceof' operation
