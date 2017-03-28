@@ -11,7 +11,6 @@ The SmartMarket Project created and developed by students (with guidance) as the
 As required in our project, we are using high resolution of warnings notification. In particular, we added this warnings (Beyond those that exist by default):
 1. Possible accidental Boolean assignment.
 1. empty statement
-1. unused object allocation
 1. missing synchronized modifier on inherited method
 1. class overrides 'equals()' but not 'hascode()'
 1. unused type parameter
