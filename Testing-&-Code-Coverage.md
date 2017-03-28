@@ -1,5 +1,10 @@
 # Testing in Smart Market Project
 
+## How to run our tests?
+
+Run 'mvn test' from the parent directory of the project - as simple as that.
+This will run all our unit testing.
+
 ## How do we test the project?
 
 1. Compiling on every commit - we use Travis to compile and run our unit tests on every commit. If the build fails, we get notification for that and we can see 'x' near the commit message.
