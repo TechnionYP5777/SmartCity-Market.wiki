@@ -8,13 +8,17 @@ In our project we created an interface that gives simple functionality of storin
 ## How to use it
 We will continue with the example of Users and history.
 in class that handle the login screen, use DI to get an instance of IPersistentStore
-`IPersistentStore persistentStore = InjectionFactory.getInstance(Xml.PersistentStore.class);`
+``````java
+IPersistentStore persistentStore = InjectionFactory.getInstance(Xml.PersistentStore.class);
+``````
 Create XML template that will store your data. create xml file under Login resource file Users.xml.
 Add info to it
-`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+``````xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Users>
     <user>Nirvana</user>
     <user>Radiohead</user>
     <user>Led Zeppelin</user>
-</Users>`
+</Users>
+``````
 
