@@ -31,4 +31,11 @@ public class UsersData{
 }
 ``````
 
+Now you only need to use the stored data, for example to restore data. use it in screen initialize.
 
+``````java
+public void screenInitialize() {
+	UsersData data= persistentStore .restoreObject(new UsersData(), UsersData.class);
+	usersHistoryTextBox.setItems(data.users, 0); 
+}
+``````
