@@ -2,8 +2,8 @@
 ## What is it?
 In computer science, persistence refers to the characteristic of state that outlives the process that created it. This is achieved in practice by storing the state as data in computer data storage.
 ## Why to use it?
-Let’s explain it with an example. Suppose you have a GUI history username text box. Every user that inserts into this text box need to be saved in a way that in the next time the screen will be load the inserted usernames will be restored. The same scenario for application restart.
+Let’s explain it with an example. Suppose you have a GUI history username text box. Every user that inserts into this text box need to be saved in a way that in the next time the screen will be load the inserted usernames will be restored. The same scenario for application restart. The solution is saving the state of the application with persistence!
 ## Persistence in our project
-In our project we create interface that gives simple functionality of storing and restoring info. We use the JAXB- which stand for Java Architecture for XML Binding. With JAXB we can do unmarshalling (reading) XML instance documents into Java content trees, and then marshalling (writing) Java content trees back into XML instance documents.
+In our project we created an interface that gives simple functionality of storing and restoring info. We use the JAXB- which stand for Java Architecture for XML Binding. With JAXB we can do unmarshalling (reading) XML instance documents into Java content trees, and then marshalling (writing) Java content trees back into XML instance documents.
 ## How to use it
 `TBD`
