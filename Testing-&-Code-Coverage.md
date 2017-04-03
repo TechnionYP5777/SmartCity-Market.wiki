@@ -5,7 +5,7 @@
 Run 'mvn test' from the parent directory of the project - as simple as that.
 This will run all our unit testing.
 The excepted result should be success on each one of the modules and should look like: 
-![](https://ibb.co/b9UA6F)
+![maven success](https://ibb.co/b9UA6F)
 
 ## How do we test the project?
 
