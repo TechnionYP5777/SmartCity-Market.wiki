@@ -18,7 +18,7 @@ In this page, we note the tasks need to be done in sprint 3:
 
 		c. Edit profile: general info, unwanted ingredients.
 
-		d. Restore grocery list in different cart. 
+		d. Restore grocery list. 
 
 		e. Forget password
 
