@@ -5,7 +5,7 @@
 Run 'mvn test' from the parent directory of the project - as simple as that.
 This will run all our unit testing.
 The excepted result should be success on each one of the modules and should look like: 
-![](https://photouploads.com/image/y20)
+![](https://github.com/TechnionYP5777/SmartCity-Market/blob/master/results.JPG)
 
 
 ## How do we test the project?
