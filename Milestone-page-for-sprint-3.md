@@ -61,3 +61,5 @@ In this page, we note the tasks need to be done in sprint 3:
 
 		c.	Maybe each cart will receive all the products and gets updates.
 
+
+        7. Add Tooltip to Worker/Manager and Customer 
