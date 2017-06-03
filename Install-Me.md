@@ -1,22 +1,78 @@
-In this wiki we'll try give quick & simple instructions for installing and running our software.
+This Wiki is a quick & simple guide for installing and running our software.
 
-First thing you need to do is installing the environment needed for our software, do this by following the instructions in https://github.com/SpartanRefactoring/Spartanizer/issues/736 + maven + Sparatanizer plugin for eclipse.
+# Installation
 
-After doing this we can start being more specific to our project:
+## Requirements:
 
-1. In your linux os, cd to the location you want the project to be downloaded to and use **git clone https://github.com/TechnionYP5777/SmartCity-Market.git**
+1. Operation System: Linux (the project is fully tested on Ubonto 16.04)
 
-2. Install javafx on your machine in the following way:
-     - install javafx on linux (apt-get install openjfx)
-     - install javafx from tutorial 
-       (https://wiki.eclipse.org/Efxclipse/Tutorials#Tutorial:_Adding_e.28fx.29clipse_to_eclipse)
-     - download gluon scene builder (http://gluonhq.com/download/scene-builder-linux-deb/)
-     - apply scene builder for eclipse via windows->preferneces->javafx-> set scenebuilder path
+Installation: [Click Here](https://www.ubuntu.com/download/desktop)
 
-3. Import the project using eclipse. Use the "Import existing project" in eclipse and navigate to "SmartCity-Market" dir.
+2. Development environment: Eclipse Neon
 
-4. Basically we are done. What's left to do in order to verify all works OK is to run "mvn clean install" from the command line in the projects dir. The command output should be SUCCESS for each module in our project. (Common, Customer, Employee, Server)
+Installation: [Click Here](https://www.ubuntu.com/download/desktop)
 
-Enjoy ! :)
- 
- 
+3. Project Coding language: Java 8.0
+
+Installation: sudo apt-get install default-jdk
+
+4. Maven
+
+Installation: sudo apt-get install maven
+
+5. JavaFX:
+
+Installation:
+  a. Install on Linux, On terminal run: sudo apt-get install openjfx
+  b. Install on Eclipse, follow tutorial [Here] (https://wiki.eclipse.org/Efxclipse/Tutorials/AddingE(fx)clipse_to_eclipse)
+
+6. Git:
+
+Installation: sudo apt-get install git
+
+## Import project:
+
+1. In your Linux os, go to your eclipse workspace location and clone the project using:
+
+**git clone https://github.com/TechnionYP5777/SmartCity-Market.git**
+
+2. On eclipse, File -> import... -> Maven -> Existing Maven Projects -> choose the directory of 'Smart-Market' which was cloned in step 1.
+
+# Project Execution:
+
+## Running server: 
+
+On eclipse, Run -> Run Configuration -> Java Application:
+
+1. On 'Main' tab: Project -> Browse: Server, Main class: ServerRunner.Main
+
+2. On Arguments tab: -i 127.0.0.1 -n 1 -p 2000  -v ALL -t 50000
+
+* Server usage:
+
+-i <ip> - The server IP (Using local ip due to security issues)
+-n <number_of_threads> - How many threads the server will run on
+-p <port> - Server port (Currently, the clients configured to communicate on port 2000)
+-v <verbosity> - Server log verbosity level
+-t <time> - How long to run the server in minutes
+
+## Running Employee: 
+
+On eclipse, Run -> Run Configuration -> Java Application:
+
+1. On 'Main' tab: Project -> Browse: Employee, Main class: EmployeeGui.EmployeeApplicationScreen
+
+*Note: The 'Employee' application plays video on start, you might get an exception that JavaFx failed to run the video.
+       In this case, execture from eclipse the video: Package Explorer -> Employee -> src/main/resources/ -> 
+                                                      EmployeeMainScreen -> SmartMarketSplash.mp4
+       Then you will get a popup to install missing libraries, install all the offered libraries and run the project again.
+
+## Running Customer: 
+
+On eclipse, Run -> Run Configuration -> Java Application:
+
+1. On 'Main' tab: Project -> Browse: Customer, Main class: CustomerGuiScreen.CustomerApplicationScreen
+
+For using the project, please read manual.
+
+Good luck & Enjoy ! :)
