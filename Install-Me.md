@@ -38,6 +38,21 @@ Installation: sudo apt-get install git
 
 2. On eclipse, File -> import... -> Maven -> Existing Maven Projects -> choose the directory of 'Smart-Market' which was cloned in step 1.
 
+# Scan application for Android
+
+The SmartMarket supports a scanner to scan the Smartcodes.
+
+## The application can be downloaded here:
+
+https://drive.google.com/open?id=0B8uDyTacJA40SkNDdG1KSVdWaVk
+
+## Using the scanner
+
+IP - The ip to send the barcode to. use ifconfig to find the ip of your machine.
+Port - Use 4000
+
+Then click on the scan picture and aim for the smartcode.
+
 # Project Execution:
 
 ## Running server: 
