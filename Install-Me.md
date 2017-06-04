@@ -40,7 +40,7 @@ Installation: sudo apt-get install git
 
 # Scan application for Android
 
-The SmartMarket supports a scanner to scan the Smartcodes.
+The SmartMarket supports a scanner to scan the Smartcodes for the employees and customers.
 
 ## The application can be downloaded here:
 
@@ -48,8 +48,9 @@ https://drive.google.com/open?id=0B8uDyTacJA40SkNDdG1KSVdWaVk
 
 ## Using the scanner
 
-IP - The ip to send the barcode to. use ifconfig to find the ip of your machine.
-Port - Use 4000
+**IP -** The ip to send the barcode to. use ifconfig to find the ip of your machine.
+
+**Port -** Use 4000
 
 Then click on the scan picture and aim for the smartcode.
 
@@ -65,11 +66,15 @@ On eclipse, Run -> Run Configuration -> Java Application:
 
 * Server usage:
 
--i <ip> - The server IP (Using local ip due to security issues)
--n <number_of_threads> - How many threads the server will run on
--p <port> - Server port (Currently, the clients configured to communicate on port 2000)
--v <verbosity> - Server log verbosity level
--t <time> - How long to run the server in minutes
+  **-i \<ip\> -** The server IP (Using local ip due to security issues)
+
+  **-n \<number_of_threads\> -** How many threads the server will run on
+
+  **-p \<port\> -** Server port (Currently, the clients configured to communicate on port 2000)
+
+  **-v \<verbosity\> -** Server log verbosity level
+
+  **-t \<time\> -** How long to run the server in minutes
 
 ## Running Employee: 
 
@@ -77,7 +82,7 @@ On eclipse, Run -> Run Configuration -> Java Application:
 
 1. On 'Main' tab: Project -> Browse: Employee, Main class: EmployeeGui.EmployeeApplicationScreen
 
-*Note: The 'Employee' application plays video on start, you might get an exception that JavaFx failed to run the video.
+    *Note: The 'Employee' application plays video on start, you might get an exception that JavaFx failed to run the video.
        In this case, execture from eclipse the video: Package Explorer -> Employee -> src/main/resources/ -> 
                                                       EmployeeMainScreen -> SmartMarketSplash.mp4
        Then you will get a popup to install missing libraries, install all the offered libraries and run the project again.
