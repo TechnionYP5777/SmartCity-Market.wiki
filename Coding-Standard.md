@@ -43,7 +43,39 @@ Use it to do the refactoring of all your code and don't ignore itipst tips, exce
 
 	a. Canonicalization > TwoDeclarationsIntoOne.
 
-	b. Idiomatic > ExpressionStatementAssertTrueFalse.
+	b. Under Idiomatic, Uncheck the following:
+
+   [![](https://s21.postimg.org/wuypmakoj/idiomatic_submenu.png)](https://s21.postimg.org/wuypmakoj/idiomatic_submenu.png)
+
+
+        c. Under Inlining, Uncheck the following:
+
+   [![](https://s21.postimg.org/pg9dtwysz/inlining_submenu.png)](https://s21.postimg.org/pg9dtwysz/inlining_submenu.png)
+
+
+        d. Under Nominal, Uncheck the following:
+
+   [![](https://s21.postimg.org/ir2udwdgz/nominal_submenu.png)](https://s21.postimg.org/ir2udwdgz/nominal_submenu.png)
+
+
+        e. Under Structural, Uncheck the following:
+
+   [![](https://s21.postimg.org/ttciq2wxf/structural_submenu.png)](https://s21.postimg.org/ttciq2wxf/structural_submenu.png)
+
+
+        f. Under Structural->Collapse, Uncheck the following:
+
+   [![](https://s21.postimg.org/spsee4cab/structural-collapse_submenu.png)](https://s21.postimg.org/spsee4cab/structural-collapse_submenu.png)
+
+
+        g. Under Structural->Syntactic baggage, Uncheck the following:
+
+   [![](https://s21.postimg.org/rq23iex4j/structural-syntactic_baggage.png)](https://s21.postimg.org/rq23iex4j/structural-syntactic_baggage.png)
+
+
+        h. Under Structural->Trivialization, Uncheck the following:
+
+   [![](https://s21.postimg.org/wd85k6khf/trivialization.png)](https://s21.postimg.org/wd85k6khf/trivialization.png)
 
 ## Documentation
 Use JavaDoc to all your classes.
