@@ -20,3 +20,16 @@ This is how you do it:
   8. Under "Network connection" (in the right part of the window), choose Custom ans select Vmnet0.
 
   9. ok on all windows and you're done!
+
+
+## on VMware Player:
+
+  1. Choose the desired vm from the list and press on "Edit virtual machine settings".
+
+  2. In the widow that opened, choose "network adapter" from the list.
+
+  3. Under "Network connection" (in the right part of the window), choose Bridged and press on "Configure Adapters" (you will need to give administrator privileges).
+
+  4. In the sub window that opened, tick only the network card that you use in order to connect the internet
+
+  5. press ok on all windows and you're done!
