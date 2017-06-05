@@ -97,6 +97,6 @@ For using the project, please read manual.
 
 ## Using the app with VMware
 If you run the applications in virtual machine, you will need to configure the vm to connect the network adapter directly.
-You fin tutorial for that in [This Wiki](https://github.com/TechnionYP5777/SmartCity-Market/wiki/Configure-VMware-to-enable-virtual-machine-connecting-to-the-Network-Card) 
+You can find a tutorial for that in [This Wiki](https://github.com/TechnionYP5777/SmartCity-Market/wiki/Configure-VMware-to-enable-virtual-machine-connecting-to-the-Network-Card) 
 
 Good luck & Enjoy ! :)
