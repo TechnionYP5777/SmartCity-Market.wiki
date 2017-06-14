@@ -1,11 +1,11 @@
-These wikipage will present the Locations feature design.
+This wikipage will present the Locations feature design.
 
 # What is a location in the SmartMarket perspective
 Location it's a coordinate of a shelf product.
 
 The location describes with: passage, side of the passage (left or right) and shelf (the height).
-Defining an appropriate location for every product, is a good way of monitoring the market status.
+Defining an appropriate location for every product, it's a good way of monitoring the market status.
 Also the fact that products are located, able to help the customers to get sense of orientation while doing their shopping with our smart app.
 
 ## SmartMarket map model
-***add soon***
+***adding soon***
