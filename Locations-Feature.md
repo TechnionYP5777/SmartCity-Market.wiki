@@ -12,7 +12,7 @@ Also the fact that products are located, able to help the customers to get sense
 
 **Map Description:** 
 The SmartMarket is mapped with blocks of shelfs. Every block has one coordinate (x,y) and also height attribute (= number of selfs 'floor'). 
-The mapping of the SmartMarket is done in cooperation between the Market owners and SmartMarket engineers, prior to the beginning of the SmartMarket daily functionality.
+The mapping of the SmartMarket is done in cooperation between the Market owners and SmartMarket engineers, prior to the beginning of the SmartMarket daily functionality use.
  
 ## Locations Functionality
 ***--- coming soon ---***
