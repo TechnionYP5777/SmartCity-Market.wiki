@@ -18,5 +18,6 @@ The mapping of the SmartMarket is done in cooperation between the Market owners 
 Locations feature serves both sides of the SmartMarket clients: Employees and Customers.
 ### Place Product On Shelf
 An employee (worker/manager) can place a product package on a shelf using Locations functionality.
+
 **employee.PlaceProductPackageOnShelf() - Work Flow**
 [![worker.PlaceProductPackageOnShelf()(1).png](https://s4.postimg.org/5fiu2b8wt/worker.Place_Product_Package_On_Shelf_1.png)](https://*postimg.org/image/6uker19zt/)
