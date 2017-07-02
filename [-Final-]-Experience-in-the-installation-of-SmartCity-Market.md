@@ -1,3 +1,2 @@
-> Working on it
 
-1. Installation is VERY long, some jar files or a maven script would be much more convinient
+Fairly simple to run, but jar files would be much more convenient
