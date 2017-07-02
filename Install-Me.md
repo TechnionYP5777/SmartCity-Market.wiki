@@ -82,11 +82,19 @@ On eclipse, Run -> Run Configuration -> Java Application:
 
 1. On 'Main' tab: Project -> Browse: Employee, Main class: EmployeeGui.EmployeeApplicationScreen
 
-2. On Arguments tab: -i 127.0.0.1 -p 2000 (To disable opening video add: -d)
+2. On Arguments tab: -i 127.0.0.1 -p 2000 -v true
+
+* Employee usage:
+
+  **-i \<ip\> -** The Employee IP (Using local ip due to security issues)
+
+  **-p \<port\> -** Employee port (Currently, the clients configured to communicate on port 2000)
+
+  **-v \<show opening video\> -** Employee opening video (Currently, configure to show - with true. To disable it configure it false)
 
     *Note: The 'Employee' application plays video on start, you might get an exception that JavaFx failed to run the video.
        In this case, execture from eclipse the video: Package Explorer -> Employee -> src/main/resources/ -> 
-                                                      EmployeeMainScreen -> SmartMarketSplash.mp4
+                                                      EmployeeMainScreen -> vid.mp4
        Then you will get a popup to install missing libraries, install all the offered libraries and run the project again.
 
 ## Running Customer: 
@@ -95,7 +103,21 @@ On eclipse, Run -> Run Configuration -> Java Application:
 
 1. On 'Main' tab: Project -> Browse: Customer, Main class: CustomerGuiScreen.CustomerApplicationScreen
 
-2. On Arguments tab: -i 127.0.0.1 -p 2000 (To disable opening video add: -d)
+2. On Arguments tab: -i 127.0.0.1 -p 2000 -v true
+
+
+* Customer usage:
+
+  **-i \<ip\> -** The Employee IP (Using local ip due to security issues)
+
+  **-p \<port\> -** Employee port (Currently, the clients configured to communicate on port 2000)
+
+  **-v \<show opening video\> -** Customer opening video (Currently, configure to show - with true. To disable it configure it false)
+
+*Note: The 'Customer' application plays video on start, you might get an exception that JavaFx failed to run the video.
+       In this case, execture from eclipse the video: Package Explorer -> Customer -> src/main/resources/ -> 
+                                                      CustomerWelcomeScreen -> vid.mp4
+       Then you will get a popup to install missing libraries, install all the offered libraries and run the project again.
 
 For using the project, please read manual.
 
