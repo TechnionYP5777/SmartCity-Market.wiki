@@ -1,1 +1,40 @@
+As a client, I would not want to go through all the installation steps listed. 
+That was quite tiresome and took all the time I was working on ..
+A simple runnable jar would fix the problem :)
+
+I started by reading your Wiki page in order to understand the goal of the system. 
+Must point out that this is an awesome idea!
+
+Then, I followed the "Install" Me guide, and his instructions:
+
+1. The clone took a relatively many minutes, and stuck on 9% for a long time.
+
+<p align="center"><img src="https://s10.postimg.org/hjuf1wfl5/image.png" height="400" width="300"></p>
+
+
+2. This message afterward also took a few minutes
+
+<p align="center"><img src="https://s24.postimg.org/j1107cj9h/image.png" height="400" width="300"></p>
+
+
+3. Installed the apk file - I got stuck, because I'm an iPhone fan, and I did not have an extra Android device to work with. The trying of finding a device from someone else failed. So I skip this step..
+
+<p align="center"><img src="https://s21.postimg.org/xbi2wk2zr/image.png" height="400" width="300"></p>
+
+
+4. Running server\employee\customer - 
+The explanation was not clear (and even issues were opened)
+At the end I insert the parameters manually hoping it will work.
+
+<p align="center"><img src="https://s21.postimg.org/cmns6v7o7/image.png" height="400" width="300"></p>
+
+
+5. In addition, I needed to change the VMware definitions in order the project will build..
+
+6. At the end of the session, an error message appears to me, and the project doesnt compile. I open an issue, but didnt get an answer until the end of the class..
+
+<p align="center"><img src="https://s15.postimg.org/9v6cs06pn/image.png" height="400" width="300"></p>
+
+Finally, I did not have time to "play" with the system really (or at least part of it, without the scanner), and it's bad.
+ Sure she's stunning as we saw on the presentations!
 Good luck! :)
