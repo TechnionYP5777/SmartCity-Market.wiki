@@ -82,6 +82,8 @@ On eclipse, Run -> Run Configuration -> Java Application:
 
 1. On 'Main' tab: Project -> Browse: Employee, Main class: EmployeeGui.EmployeeApplicationScreen
 
+2. On Arguments tab: -i 127.0.0.1 -p 2000 (To disable opening video add: -d)
+
     *Note: The 'Employee' application plays video on start, you might get an exception that JavaFx failed to run the video.
        In this case, execture from eclipse the video: Package Explorer -> Employee -> src/main/resources/ -> 
                                                       EmployeeMainScreen -> SmartMarketSplash.mp4
@@ -92,6 +94,8 @@ On eclipse, Run -> Run Configuration -> Java Application:
 On eclipse, Run -> Run Configuration -> Java Application:
 
 1. On 'Main' tab: Project -> Browse: Customer, Main class: CustomerGuiScreen.CustomerApplicationScreen
+
+2. On Arguments tab: -i 127.0.0.1 -p 2000 (To disable opening video add: -d)
 
 For using the project, please read manual.
 
