@@ -16,6 +16,10 @@ SmartMarket is a software for managing the supermarket inventory easily and effe
 
 6. Big Data - collect statiscs on products (Best sellers, favorite manufactures, etc)
 
+# Guides
+
+* To install the project please enter [Install Me](https://github.com/TechnionYP5777/SmartCity-Market/wiki/Install-Me)
+* For info about the Smart Market usages and features please enter [User Guide](https://github.com/TechnionYP5777/SmartCity-Market/wiki/User-Guide)
 # Authors:
 
 Aviad Cohen, Noam Yefet, Shimon Azulay, Idan Atias, Lior Ben Ami.
