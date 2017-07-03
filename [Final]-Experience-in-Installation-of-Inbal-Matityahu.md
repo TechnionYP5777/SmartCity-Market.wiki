@@ -44,16 +44,17 @@ Finally, I did not have time to "play" with the system really (or at least part 
 
 A spelling error was found in Install Me - CustomerGuiScreen.CustomerApplicationScreen instead of
 CustomerGuiScreens.CustomerApplicationScreen
+
 After going through your file folders I realized..
 
 We'll go for tests-
 
-Customer -
+**Customer** -
 
 The registration went smooth -
 <p align="center"><img src="https://s21.postimg.org/q1skc48qf/image.png" height="300" width="500"></p>
 
-Although when registering - there no limit on the fields type -
+Although when registering - there **no limit** on the fields type -
 first and last name can be numbers, and the answer of the question as well.
 I think its prefer to limit.
 
@@ -65,7 +66,7 @@ I continue to "play" with the system -
 
 From this point I finished the user testing, hence it is only using the scanner from now. Since I have an iPhone I got permission from Tanya not to check this part...
 
-Employee -
+**Employee**-
 <p align="center"><img src="https://s21.postimg.org/9eapkewsn/image.png" height="300" width="500"></p>
 
 Again, without checking the scanner -
@@ -76,6 +77,6 @@ play with both- manager and worker users
 
 For summary, Excellent project! 
 A great GUI, and the music is pleasant! :)
-Too bad I could not perform the scanner test, which caused that main features on the system will not check.
+Too bad I could not perform the scanner test, which caused that main features on the system will not checked by me.
 
 Good luck! :)
