@@ -101,7 +101,7 @@ On eclipse, Run -> Run Configuration -> Java Application:
 
 On eclipse, Run -> Run Configuration -> Java Application:
 
-1. On 'Main' tab: Project -> Browse: Customer, Main class: CustomerGuiScreen.CustomerApplicationScreen
+1. On 'Main' tab: Project -> Browse: Customer, Main class: CustomerGuiScreens.CustomerApplicationScreen
 
 2. On Arguments tab: -i 127.0.0.1 -p 2000 -v true
 
