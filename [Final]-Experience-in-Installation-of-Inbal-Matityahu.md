@@ -48,5 +48,27 @@ After going through your file folders I realized..
 
 We'll go for tests-
 
+Customer -
+
+The registration went smooth -
+<p align="center"><img src="https://s21.postimg.org/q1skc48qf/image.png" height="300" width="500"></p>
+
+Although when registering - there no limit on the fields type -
+first and last name can be numbers, and the answer of the question as well.
+I think its prefer to limit.
+
+<p align="center"><img src="https://s17.postimg.org/tfuplt2db/image.png" height="300" width="500"></p>
+
+I continue to "play" with the system -
+
+<p align="center"><img src="https://s3.postimg.org/5ssdbu5c3/image.png" height="300" width="500"></p>
+
+From this point I finished the user testing, hence it is only using the scanner from now. Since I have an iPhone I got permission from Tanya not to check this part...
+
+Employee -
+
+
+
+
 
 Good luck! :)
