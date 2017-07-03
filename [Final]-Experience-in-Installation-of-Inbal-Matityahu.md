@@ -66,9 +66,16 @@ I continue to "play" with the system -
 From this point I finished the user testing, hence it is only using the scanner from now. Since I have an iPhone I got permission from Tanya not to check this part...
 
 Employee -
+<p align="center"><img src="https://s21.postimg.org/9eapkewsn/image.png" height="300" width="500"></p>
 
+Again, without checking the scanner -
+play with both- manager and worker users
 
+<p align="center"><img src="https://s18.postimg.org/70mw4qsw9/image.png" height="300" width="500"></p>
+<p align="center"><img src="https://s10.postimg.org/v7rz3owrt/image.png" height="300" width="500"></p>
 
-
+For summary, Excellent project! 
+A great GUI, and the music is pleasant! :)
+Too bad I could not perform the scanner test, which caused that main features on the system will not check.
 
 Good luck! :)
