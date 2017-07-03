@@ -16,4 +16,4 @@ After the information has been refined into properties, the Dedcuder takes place
 note that sometimes the deducer reaches multiple conclusion. In that case,  we peak one of them randomly (using Decider)
 
 ## Explainer feature - Please elaborate
-After each sale is deduced, the module will log the sale that suggested, and explain why it suggested it. That is, what was the sequence of logical decisions made him decide to offer this sale. In this way the manager can monitor the module operation.
+After each sale is deduced, the module will log the sale that suggested, and explain why it suggested it. Meaning, what was the sequence of logical decisions made him decide to offer this sale. In this way the manager can monitor the module operation.
