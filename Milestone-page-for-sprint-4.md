@@ -22,6 +22,12 @@ In this page, we note the tasks need to be done in sprint 3:
 
 	b.	View in customer
 
+
+5.	Sales Module
+	a.	Suggest special sale according to store, warehouse and customer state
+
+	b.	the customer can offer Sale to the system
+
 5.	Scale in cart (nice to have)
 
 	a.	Add weight of products
@@ -30,4 +36,5 @@ In this page, we note the tasks need to be done in sprint 3:
 
 6.	Commercials for costumers (nice to have)
 
-7.	Testing of GUI
+7.	Testing of GUI (nice to have)
+
