@@ -1,3 +1,5 @@
+**DAY 1:**
+
 As a client, I would not want to go through all the installation steps listed. 
 That was quite tiresome and took all the time I was working on ..
 A simple runnable jar would fix the problem :)
@@ -37,4 +39,14 @@ At the end I insert the parameters manually hoping it will work.
 
 Finally, I did not have time to "play" with the system really (or at least part of it, without the scanner), and it's bad.
  Sure she's stunning as we saw on the presentations!
+
+**DAY 2:**
+
+A spelling error was found in Install Me - CustomerGuiScreen.CustomerApplicationScreen instead of
+CustomerGuiScreens.CustomerApplicationScreen
+After going through your file folders I realized..
+
+We'll go for tests-
+
+
 Good luck! :)
