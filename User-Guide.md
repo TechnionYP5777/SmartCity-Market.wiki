@@ -12,9 +12,17 @@ _pass: worker_
 **Alice**  
 _user: alice_  
 _pass: 1234_  
+
+Alice buy only milk and allergic to: peanuts, soya, gluten
+This impact the sales she will receive.
+
 **Bob**  
 _user: bob_  
 _pass: 1234_  
+
+Bob buy anything but milk.
+This impact the sales he will receive.
+
 
 # Pre-prepared Smartcodes
 You can scan our pre-prepared Smartcodes from [here](https://drive.google.com/drive/folders/0B4g5jbhEYGZxdHlFcmd3dUFyd28?usp=sharing)
