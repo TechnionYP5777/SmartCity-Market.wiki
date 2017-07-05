@@ -4,7 +4,7 @@ In addition, the customer can offer sales to the system. The system examine the 
 
 ## How it works
 ### source of knowledge 
-As mentioned above, the module is really not dependent. Thus, the server need to send it the data to analyze. According to that data, the module can start working. The data the module need is: History of shopping, Stock status, Expiration dates of products, and when the module need to suggest/examine offer its need also the current user grocery list, and the product to offer sale for / the offer to examine.
+As mentioned above, the module is really not dependent. Thus, the server need to send it the data to analyze. According to that data, the module can start working. The data the module need is: History of shopping, Stock status, Expiration dates of products, catalog of all products, and when the module need to suggest/examine offer its need also the current user grocery list, and the product to offer sale for / the offer to examine.
 Please note that the module will not offer sale each time requested (for obvious reasons)
 
 ### Extractor - Mining the data
